@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mani Chandu Yerubandi · AI/ML Engineer</title>
+<meta name="description" content="Mani Chandu Yerubandi is an AI/ML Engineer at Accenture building production Generative AI, Agentic AI and RAG systems with LLMs for financial-services clients.">
+<meta property="og:title" content="Mani Chandu Yerubandi · AI/ML Engineer">
+<meta property="og:description" content="Production Generative AI, Agentic AI and RAG systems with LLMs.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B4ACB'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='white'%3EMY%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #EEF1EE;
+  --surface: #F9FBF9;
+  --ink: #18233D;
+  --muted: #556074;
+  --rule: #C9D1CC;
+  --blue: #2B4ACB;
+  --on-blue: #FFFFFF;
+  --hl: #F3DC5A;
+  --hl-ink: #18233D;
+  --bar: #D6DDD8;
+  --sans: "Bricolage Grotesque", "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0E1830; --surface: #15213D; --ink: #E5E9F1; --muted: #A1ABBE; --rule: #2B3858;
+    --blue: #93A6FF; --on-blue: #0E1830; --hl: rgba(243, 220, 90, .36); --hl-ink: #FFF7CF; --bar: #24314F;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0E1830; --surface: #15213D; --ink: #E5E9F1; --muted: #A1ABBE; --rule: #2B3858;
+  --blue: #93A6FF; --on-blue: #0E1830; --hl: rgba(243, 220, 90, .36); --hl-ink: #FFF7CF; --bar: #24314F;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { max-width: 100%; }
+a { color: var(--blue); text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--blue); color: var(--on-blue); padding: 8px 14px; border-radius: 6px; z-index: 50; }
+.skip:focus { left: 12px; }
+.wrap { width: min(1120px, 100% - 48px); margin-inline: auto; }
+
+/* Top bar */
+.top {
+  position: sticky; top: 0; z-index: 20;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--rule);
+}
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
+.brand { font-weight: 700; font-size: 1.05rem; color: var(--ink); text-decoration: none; font-variation-settings: "wdth" 85; }
+.nav { display: flex; align-items: center; gap: 22px; }
+.nav a { color: var(--ink); text-decoration: none; font-size: .97rem; }
+.nav a:hover { color: var(--blue); }
+.theme-btn {
+  border: 1px solid var(--rule); background: transparent; color: var(--ink);
+  width: 38px; height: 38px; border-radius: 50%; cursor: pointer; display: grid; place-items: center;
+}
+.theme-btn:hover { border-color: var(--blue); color: var(--blue); }
+.theme-btn svg { width: 18px; height: 18px; }
+@media (max-width: 720px) { .nav a:not(.keep) { display: none; } }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 11px 20px; border-radius: 999px; font: inherit; font-weight: 600; font-size: .98rem;
+  text-decoration: none; cursor: pointer; border: 1.5px solid var(--blue);
+}
+.btn-solid { background: var(--blue); color: var(--on-blue); }
+.btn-solid:hover { filter: brightness(1.08); }
+.btn-line { background: transparent; color: var(--blue); }
+.btn-line:hover { background: color-mix(in srgb, var(--blue) 10%, transparent); }
+
+/* Hero */
+.hero { padding: 72px 0 88px; }
+.hero .wrap { display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center; }
+.name {
+  margin: 0 0 18px;
+  font-size: clamp(3.4rem, 8.4vw, 6.6rem);
+  line-height: .9;
+  font-weight: 800;
+  letter-spacing: -.01em;
+  font-variation-settings: "wdth" 75, "opsz" 96;
+}
+.role { margin: 0 0 22px; color: var(--muted); font-size: 1.05rem; }
+.lede { margin: 0 0 14px; font-size: clamp(1.3rem, 2.2vw, 1.6rem); line-height: 1.3; font-weight: 500; max-width: 30ch; }
+.intro { margin: 0 0 28px; max-width: 52ch; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* Demo slip */
+.slip {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 6px 6px 14px 14px;
+  padding: 26px 26px 22px;
+  position: relative;
+  box-shadow: 0 1px 0 var(--rule), 0 24px 48px -32px rgba(24, 35, 61, .45);
+}
+.slip::before {
+  content: ""; position: absolute; left: 14px; right: 14px; top: -1px; height: 2px;
+  background: repeating-linear-gradient(90deg, var(--paper) 0 8px, transparent 8px 14px);
+}
+.slip h2 { margin: 0; font-size: 1.15rem; font-weight: 700; }
+.slip .sub { margin: 2px 0 18px; color: var(--muted); font-size: .93rem; }
+.line-item {
+  font-family: var(--mono); font-size: .98rem; padding: 12px 14px;
+  border: 1px dashed var(--rule); border-radius: 8px; margin-bottom: 6px; word-spacing: .2em;
+}
+.vendor { font-size: .86rem; color: var(--muted); margin: 0 0 16px; }
+mark {
+  color: inherit; padding: 0 2px; border-radius: 2px;
+  background: linear-gradient(var(--hl), var(--hl)) no-repeat left center / 0% 100%;
+  transition: background-size .45s ease;
+}
+mark.lit { background-size: 100% 100%; color: var(--hl-ink); }
+.steps { list-style: none; margin: 0; padding: 0; counter-reset: s; }
+.step {
+  counter-increment: s; display: grid; grid-template-columns: 30px 1fr; gap: 10px;
+  padding: 12px 0; border-top: 1px solid var(--rule);
+  transition: opacity .35s ease;
+}
+.step::before {
+  content: counter(s); width: 24px; height: 24px; border-radius: 50%;
+  border: 1.5px solid var(--blue); color: var(--blue); font-size: .8rem; font-weight: 700;
+  display: grid; place-items: center; margin-top: 1px;
+}
+.step.wait { opacity: .28; }
+.step-title { font-weight: 600; font-size: .95rem; margin: 0 0 4px; }
+.step-body { font-size: .93rem; color: var(--muted); }
+.expansion { color: var(--ink); }
+.cands { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 7px; }
+.cand { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; font-size: .88rem; }
+.cand .code { font-family: var(--mono); font-size: .82rem; }
+.cand .score { font-family: var(--mono); font-size: .82rem; color: var(--muted); }
+.cand .track { display: block; grid-column: 1 / -1; height: 6px; background: var(--bar); border-radius: 3px; overflow: hidden; }
+.cand .fill { display: block; height: 100%; width: 0; background: var(--muted); border-radius: 3px; transition: width .6s ease; }
+.cand.pick .fill { background: var(--blue); }
+.result { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; color: var(--ink); }
+.result .code { font-family: var(--mono); font-weight: 500; background: var(--hl); color: var(--hl-ink); padding: 1px 6px; border-radius: 3px; }
+.result strong { font-weight: 700; }
+.slip-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
+.slip-foot small { color: var(--muted); font-size: .8rem; }
+.slip-foot .btn { padding: 8px 16px; font-size: .9rem; }
+
+/* Sections */
+section { padding: 88px 0; border-top: 1px solid var(--rule); }
+.sec-head { max-width: 680px; margin-bottom: 44px; }
+.sec-head h2 {
+  margin: 0 0 10px; font-size: clamp(2.1rem, 4.4vw, 3.1rem); line-height: 1; font-weight: 800;
+  font-variation-settings: "wdth" 78, "opsz" 72; letter-spacing: -.005em;
+}
+.sec-head p { margin: 0; color: var(--muted); }
+
+/* Case study */
+.case { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+.case + .case { margin-top: 80px; padding-top: 72px; border-top: 1px dashed var(--rule); }
+.case h3 { margin: 0 0 6px; font-size: 1.75rem; line-height: 1.15; font-weight: 700; font-variation-settings: "wdth" 85; }
+.case .tagline { margin: 0 0 20px; font-size: 1.12rem; font-weight: 500; }
+.case p { max-width: 60ch; }
+.case ul { padding-left: 1.1em; margin: 0 0 20px; }
+.case li { margin-bottom: 8px; }
+.case li::marker { color: var(--blue); }
+.built { font-size: .92rem; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 12px; margin-top: 4px; }
+.built b { color: var(--ink); font-weight: 600; }
+
+.figure { background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 26px; align-self: start; position: sticky; top: 96px; }
+.figure h4 { margin: 0 0 4px; font-size: 1.02rem; }
+.figure .cap { margin: 0 0 22px; color: var(--muted); font-size: .9rem; }
+.acc { display: grid; gap: 18px; }
+.acc-row .lbl { display: flex; justify-content: space-between; font-size: .95rem; margin-bottom: 6px; }
+.acc-row .lbl b { font-size: 1.5rem; line-height: 1; font-variation-settings: "wdth" 80; }
+.acc-row .track { height: 14px; background: var(--bar); border-radius: 7px; overflow: hidden; }
+.acc-row .fill { height: 100%; border-radius: 7px; }
+.acc-row.before .fill { width: 58%; background: var(--muted); }
+.acc-row.after .fill { width: 94%; background: var(--blue); }
+.figure .note { margin: 22px 0 0; padding-top: 16px; border-top: 1px solid var(--rule); font-size: .95rem; }
+
+/* Platform flow */
+.flow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: 4px 0 40px; }
+.part { padding: 0 26px 0 0; position: relative; }
+.part + .part { padding-left: 26px; border-left: 1px solid var(--rule); }
+.part h4 { margin: 0 0 4px; font-size: 1.15rem; font-weight: 700; }
+.part .feeds { font-size: .85rem; color: var(--blue); font-weight: 600; margin: 0 0 10px; }
+.part p { margin: 0 0 12px; font-size: .97rem; }
+.part .built { font-size: .86rem; }
+.graph-box { background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 24px 24px 18px; }
+.graph-box h4 { margin: 0 0 4px; font-size: 1.02rem; }
+.graph-box .cap { margin: 0 0 14px; color: var(--muted); font-size: .9rem; }
+.graph-scroll { overflow-x: auto; }
+.graph { display: block; min-width: 760px; width: 100%; height: auto; }
+.graph .node rect { fill: var(--paper); stroke: var(--rule); stroke-width: 1.5; }
+.graph .node.tool rect { stroke: var(--blue); }
+.graph .node.stop rect { stroke-dasharray: 5 4; }
+.graph .node text { fill: var(--ink); font-family: var(--sans); font-size: 13.5px; font-weight: 600; }
+.graph .node text.small { fill: var(--muted); font-size: 12px; font-weight: 400; }
+.graph .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }
+.graph .edge.dash { stroke-dasharray: 4 4; }
+.graph .elabel { fill: var(--muted); font-family: var(--sans); font-size: 12px; }
+.graph .input text { fill: var(--muted); font-family: var(--mono); font-size: 11.5px; }
+.graph-notes { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 14px 0 0; padding: 0; list-style: none; font-size: .9rem; color: var(--muted); }
+.graph-notes b { color: var(--ink); }
+
+/* Skills ledger */
+.ledger { border-top: 2px solid var(--ink); }
+.ledger-row { display: grid; grid-template-columns: 240px 1fr; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.ledger-row h3 { margin: 0; font-size: 1.05rem; font-weight: 700; }
+.ledger-row p { margin: 0; color: var(--muted); }
+
+/* About */
+.about { display: grid; grid-template-columns: 1.4fr 1fr; gap: 56px; }
+.about p { max-width: 62ch; margin: 0 0 16px; }
+.edu { border-left: 3px solid var(--blue); padding: 4px 0 4px 20px; align-self: start; }
+.edu h3 { margin: 0 0 4px; font-size: 1.1rem; }
+.edu p { margin: 0 0 4px; color: var(--muted); font-size: .97rem; }
+.edu .gpa { color: var(--ink); font-weight: 600; margin-top: 10px; }
+
+/* Contact */
+.contact { padding-bottom: 72px; }
+.contact .big {
+  display: inline-block; margin: 6px 0 28px;
+  font-size: clamp(1.5rem, 4.2vw, 2.6rem); font-weight: 700; font-variation-settings: "wdth" 80;
+  color: var(--ink); text-decoration-color: var(--blue); text-decoration-thickness: 3px; word-break: break-word;
+}
+.contact .big:hover { color: var(--blue); }
+footer { border-top: 1px solid var(--rule); padding: 24px 0 40px; color: var(--muted); font-size: .88rem; }
+
+/* Responsive */
+@media (max-width: 960px) {
+  .hero .wrap, .case, .about { grid-template-columns: 1fr; gap: 40px; }
+  .figure { position: static; }
+  .flow { grid-template-columns: 1fr; gap: 28px; }
+  .part, .part + .part { padding: 0; border-left: 0; }
+  .part + .part { padding-top: 28px; border-top: 1px solid var(--rule); }
+  .ledger-row { grid-template-columns: 1fr; gap: 4px; }
+}
+@media (max-width: 520px) {
+  .wrap { width: calc(100% - 32px); }
+  .hero { padding: 44px 0 64px; }
+  section { padding: 64px 0; }
+  .slip { padding: 20px 18px 18px; }
+  .figure, .graph-box { padding: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Mani Chandu Yerubandi</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="keep">Contact</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to dark mode">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <h1 class="name">Mani Chandu<br>Yerubandi</h1>
+        <p class="role">AI/ML Engineer at Accenture, Hyderabad</p>
+        <p class="lede">I build LLM systems that check the tax on thousands of invoices a month, and hand the hard cases to a person.</p>
+        <p class="intro">For nearly 3 years I’ve designed and run production Generative AI for financial-services clients: RAG pipelines, Agentic AI workflows on LangGraph, and the Python services around them.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="#work">See my work</a>
+          <a class="btn btn-line" href="Mani_Chandu_Yerubandi_Resume.pdf" download>Download resume</a>
+          <a class="btn btn-line" href="https://linkedin.com/in/mani-chandu-yerubandi-9030a923a/" target="_blank" rel="noopener">LinkedIn</a>
+          <!-- Add your GitHub here when ready:
+          <a class="btn btn-line" href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a> -->
+        </div>
+      </div>
+
+      <aside class="slip" aria-labelledby="demoTitle">
+        <h2 id="demoTitle">How my invoice classifier works</h2>
+        <p class="sub">A made-up invoice line, run through the same three steps.</p>
+        <div class="line-item" id="rawLine" aria-label="Invoice line item"></div>
+        <p class="vendor" id="vendor"></p>
+        <ol class="steps">
+          <li class="step" data-step="1">
+            <div>
+              <p class="step-title">Expand it with an LLM</p>
+              <div class="step-body expansion" id="expansion"></div>
+            </div>
+          </li>
+          <li class="step" data-step="2">
+            <div>
+              <p class="step-title">Search similar commodity codes</p>
+              <ul class="cands" id="cands"></ul>
+            </div>
+          </li>
+          <li class="step" data-step="3">
+            <div>
+              <p class="step-title">Re-rank with Claude and choose</p>
+              <div class="step-body result" id="result" aria-live="polite"></div>
+            </div>
+          </li>
+        </ol>
+        <div class="slip-foot">
+          <small>Illustrative example, not client data.</small>
+          <button class="btn btn-line" id="nextBtn" type="button">Try another line item</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Selected work</h2>
+        <p>Production systems I built and run at Accenture. Client details are left out, and the numbers come from business validation.</p>
+      </div>
+
+      <article class="case">
+        <div>
+          <h3>US sales tax AI</h3>
+          <p class="tagline">Checks the sales tax on ~9,000–11,000 vendor invoices a month.</p>
+          <p>Tax teams used to review vendor invoices by hand to catch under- and over-charged sales tax. I built and own the Generative AI service that does this check now. It chains specialized LLM steps and compares each invoice’s tax with the Vertex tax engine.</p>
+          <ul>
+            <li>Replaced embedding-only matching with a RAG pipeline on SAP HANA Cloud Vector Engine, using LLM expansion of line items, vendor context and Claude re-ranking.</li>
+            <li>Cut hallucinations with grounding guardrails: the model picks only from retrieved documents, tax fields come from the database, and addresses are read only as printed.</li>
+            <li>Built a multimodal validation agent: Claude Opus reads the invoice PDF and checks SAP Document AI’s extraction field by field.</li>
+            <li>Reviewer corrections are stored as embeddings and reused on similar invoices, without retraining.</li>
+            <li>Designed a model-agnostic layer for LLMs (GPT-4o, Claude Sonnet and Opus) with rate-limit handling and per-invoice error isolation.</li>
+          </ul>
+          <p class="built"><b>Built with</b> Python, Claude, GPT-4o, LangChain, SAP AI Core, SAP HANA Cloud Vector Engine, SAP BTP, OAuth 2.0</p>
+        </div>
+        <div class="figure">
+          <h4>Commodity-code accuracy</h4>
+          <p class="cap">Measured on 1,000 invoices validated by the business.</p>
+          <div class="acc">
+            <div class="acc-row before">
+              <div class="lbl"><span>Before: embedding-only matching</span><b>58%</b></div>
+              <div class="track" role="img" aria-label="58 percent"><div class="fill"></div></div>
+            </div>
+            <div class="acc-row after">
+              <div class="lbl"><span>After: RAG with Claude re-ranking</span><b>94%</b></div>
+              <div class="track" role="img" aria-label="94 percent"><div class="fill"></div></div>
+            </div>
+          </div>
+          <p class="note"><strong>Manual tax review is nearly gone.</strong> Reviewers now handle only the exceptions the system flags.</p>
+        </div>
+      </article>
+
+      <article class="case" style="display:block">
+        <h3>Collections platform</h3>
+        <p class="tagline">Three services that decide who follows up on each overdue invoice, and let collectors update invoices in plain English.</p>
+
+        <div class="flow">
+          <div class="part">
+            <h4>Strategy engine</h4>
+            <p class="feeds">Decides what needs to happen</p>
+            <p>Processes every open receivable in batches of 20,000 and assigns follow-up and escalation actions by due date, such as escalating after 14 days with no reply or when an overdue balance passes $1M.</p>
+            <p class="built"><b>Built with</b> Python, SAP Datasphere, SAP BTP</p>
+          </div>
+          <div class="part">
+            <h4>Role-based account access</h4>
+            <p class="feeds">Sends it to the right person</p>
+            <p>Finds who holds each role on an account and contract (Delivery Lead, Collector, Escalation Contact) through the enterprise PBAC API, so people in Microsoft Teams see only their own accounts.</p>
+            <p class="built"><b>Built with</b> FastAPI, aiohttp, Azure AD OAuth 2.0</p>
+          </div>
+          <div class="part">
+            <h4>Collections agent</h4>
+            <p class="feeds">Records what the customer said</p>
+            <p>Collectors check payment status and update invoices by typing a note. The agent turns it into a structured update: status, promised amount and date, and next follow-up.</p>
+            <p class="built"><b>Built with</b> LangGraph, LangChain, Azure OpenAI, FastAPI</p>
+          </div>
+        </div>
+
+        <div class="graph-box">
+          <h4>Inside the collections agent</h4>
+          <p class="cap">A simplified view of the 7-node LangGraph workflow.</p>
+          <div class="graph-scroll">
+            <svg class="graph" viewBox="0 0 960 300" role="img" aria-labelledby="gTitle gDesc">
+              <title id="gTitle">Collections agent graph</title>
+              <desc id="gDesc">A collector's note goes to Extract invoice IDs, then Check locked status. Locked invoices go to Reject with reason. Otherwise Classify intent routes to Update status, Record promise to pay, or Schedule follow-up. Record promise to pay asks the collector for a date if one is missing.</desc>
+              <defs>
+                <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M0,0 L10,5 L0,10 z" fill="currentColor" style="color: var(--muted)"></path>
+                </marker>
+              </defs>
+
+              <g class="input">
+                <text x="0" y="128">“Customer will pay</text>
+                <text x="0" y="146">$40K by the 15th”</text>
+              </g>
+              <path class="edge" d="M140 132 H168" marker-end="url(#arw)"></path>
+
+              <g class="node"><rect x="172" y="106" width="150" height="52" rx="10"></rect><text x="247" y="137" text-anchor="middle">Extract invoice IDs</text></g>
+              <path class="edge" d="M322 132 H352" marker-end="url(#arw)"></path>
+
+              <g class="node"><rect x="356" y="106" width="150" height="52" rx="10"></rect><text x="431" y="137" text-anchor="middle">Check locked status</text></g>
+              <path class="edge" d="M431 158 V214" marker-end="url(#arw)"></path>
+              <text class="elabel" x="440" y="192">locked</text>
+              <g class="node stop"><rect x="356" y="218" width="150" height="52" rx="10"></rect><text x="431" y="249" text-anchor="middle">Reject with reason</text></g>
+
+              <path class="edge" d="M506 132 H536" marker-end="url(#arw)"></path>
+              <g class="node"><rect x="540" y="106" width="140" height="52" rx="10"></rect><text x="610" y="137" text-anchor="middle">Classify intent</text></g>
+
+              <path class="edge" d="M680 132 C720 132, 720 46, 756 46" marker-end="url(#arw)"></path>
+              <path class="edge" d="M680 132 H756" marker-end="url(#arw)"></path>
+              <path class="edge" d="M680 132 C720 132, 720 218, 756 218" marker-end="url(#arw)"></path>
+
+              <g class="node tool"><rect x="760" y="20" width="186" height="52" rx="10"></rect><text x="853" y="51" text-anchor="middle">Update status</text></g>
+              <g class="node tool"><rect x="760" y="106" width="186" height="52" rx="10"></rect><text x="853" y="128" text-anchor="middle">Record promise to pay</text><text class="small" x="853" y="146" text-anchor="middle">asks for a date if missing</text></g>
+              <g class="node tool"><rect x="760" y="192" width="186" height="52" rx="10"></rect><text x="853" y="223" text-anchor="middle">Schedule follow-up</text></g>
+            </svg>
+          </div>
+          <ul class="graph-notes">
+            <li><b>9</b> approved statuses, nothing else can be written</li>
+            <li><b>Human in the loop</b> when a promised date is missing</li>
+            <li><b>Served</b> through FastAPI</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Skills</h2>
+        <p>What I use to build and run Generative AI in production.</p>
+      </div>
+      <div class="ledger">
+        <div class="ledger-row"><h3>Generative AI and LLMs</h3><p>OpenAI GPT-4o and GPT-4o-mini, Azure OpenAI, Anthropic Claude (Opus, Sonnet), prompt engineering, structured outputs, multimodal (PDF) LLMs, LLM-as-a-judge evaluation, hallucination reduction, guardrails, token and latency optimization, RAG vs. fine-tuning trade-offs</p></div>
+        <div class="ledger-row"><h3>Agentic AI</h3><p>LangChain, LangGraph, ReAct agents, multi-agent orchestration, tool and function calling, MCP-style tool usage, human-in-the-loop workflows, agent evaluation and monitoring</p></div>
+        <div class="ledger-row"><h3>RAG and retrieval</h3><p>Vector databases (SAP HANA Cloud Vector Engine), embeddings, vector search, re-ranking, chunking and indexing strategies, metadata design, retrieval optimization, document Q&amp;A</p></div>
+        <div class="ledger-row"><h3>Python backend and APIs</h3><p>Python, FastAPI, Flask, asyncio, aiohttp, REST API design and integration, OAuth 2.0, JSON and structured data flows, microservices, automated testing</p></div>
+        <div class="ledger-row"><h3>Data engineering</h3><p>SQL, pandas, data pipelines, ETL pipelines, Databricks, SAP Datasphere</p></div>
+        <div class="ledger-row"><h3>Cloud and MLOps</h3><p>AWS, SAP BTP (Cloud Foundry, AI Core, XSUAA), CI/CD, production monitoring, evaluation pipelines, automated regression testing</p></div>
+        <div class="ledger-row"><h3>Enterprise integration</h3><p>SAP S/4HANA, SAP Document AI, Vertex tax engine, Microsoft Graph API, Azure AD, enterprise document workflows</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head"><h2>About</h2></div>
+      <div class="about">
+        <div>
+          <p>I’m an AI/ML Engineer at Accenture in Hyderabad, where I’ve worked since February 2024. My work sits where LLMs meet real financial data: invoices, tax rules and receivables, where a wrong answer costs money.</p>
+          <p>That’s why I care as much about evaluation, guardrails and human review as about the model itself. I like owning a system end to end, from the first prototype to the service people depend on every day.</p>
+        </div>
+        <div class="edu">
+          <h3>B.Tech, Computer Science and Engineering</h3>
+          <p>Gandhi Institute of Technology and Management (GITAM), Vizag</p>
+          <p>2019 – 2023</p>
+          <p class="gpa">CGPA 9.02 / 10</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Contact</h2>
+        <p>I’m open to Generative AI and Agentic AI engineering roles. Email is the fastest way to reach me.</p>
+      </div>
+      <a class="big" href="mailto:manichandu2810@gmail.com">manichandu2810@gmail.com</a>
+      <div class="actions">
+        <a class="btn btn-solid" href="https://linkedin.com/in/mani-chandu-yerubandi-9030a923a/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-line" href="Mani_Chandu_Yerubandi_Resume.pdf" download>Download resume</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Mani Chandu Yerubandi</div>
+</footer>
+
+<script>
+(function () {
+  // Theme toggle
+  var root = document.documentElement;
+  var btn = document.getElementById('themeBtn');
+  var icon = document.getElementById('themeIcon');
+  var SUN = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>';
+  var MOON = '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>';
+  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+  function stored() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  function isDark() { var s = root.getAttribute('data-theme'); return s ? s === 'dark' : mq.matches; }
+  function paint() {
+    var dark = isDark();
+    icon.innerHTML = dark ? SUN : MOON;
+    btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  }
+  var s = stored();
+  if (s === 'dark' || s === 'light') root.setAttribute('data-theme', s);
+  paint();
+  btn.addEventListener('click', function () {
+    var next = isDark() ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+    paint();
+  });
+  if (mq.addEventListener) mq.addEventListener('change', paint);
+
+  // Invoice classifier demo
+  var examples = [
+    {
+      vendor: 'Vendor: office supplies distributor',
+      tokens: [['GEL', 0], ['PEN', 0], ['BLK', 1], ['0.7MM', 0], ['12PK', 1]],
+      expansion: 'Black gel ink pens, 0.7 mm tip, pack of 12',
+      cands: [['44121700', 'Writing instruments', .94], ['44121600', 'Desk supplies', .66], ['44122000', 'Folders and binders', .31]]
+    },
+    {
+      vendor: 'Vendor: industrial supplies distributor',
+      tokens: [['HX', 1], ['HD', 1], ['BLT', 1], ['SS', 1], ['M8X40', 0], ['100/BX', 1]],
+      expansion: 'Hex head bolts, stainless steel, M8 × 40 mm, box of 100',
+      cands: [['31161600', 'Bolts', .95], ['31161500', 'Screws', .81], ['31161700', 'Nuts', .49]]
+    },
+    {
+      vendor: 'Vendor: IT hardware reseller',
+      tokens: [['LT', 1], ['14IN', 1], ['I7', 0], ['16GB', 0], ['512SSD', 1], ['W/DOCK', 1]],
+      expansion: '14-inch laptop computer, Intel Core i7, 16 GB memory, 512 GB SSD, with docking station',
+      cands: [['43211500', 'Computers', .93], ['43211700', 'Computer data input devices', .58], ['43211900', 'Computer displays', .44]]
+    }
+  ];
+  var i = 0, timers = [];
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var raw = document.getElementById('rawLine'), vendor = document.getElementById('vendor');
+  var exp = document.getElementById('expansion'), cands = document.getElementById('cands'), result = document.getElementById('result');
+  var steps = document.querySelectorAll('.step');
+
+  function esc(t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
+
+  function render(ex, animate) {
+    timers.forEach(clearTimeout); timers = [];
+    raw.innerHTML = ex.tokens.map(function (t) { return t[1] ? '<mark>' + esc(t[0]) + '</mark>' : esc(t[0]); }).join(' ');
+    vendor.textContent = ex.vendor;
+    exp.textContent = ex.expansion;
+    cands.innerHTML = ex.cands.map(function (c, k) {
+      return '<li class="cand' + (k === 0 ? ' pick' : '') + '"><span><span class="code">' + c[0] + '</span> ' + esc(c[1]) + '</span>' +
+        '<span class="score">' + c[2].toFixed(2) + '</span><span class="track"><span class="fill" data-w="' + Math.round(c[2] * 100) + '"></span></span></li>';
+    }).join('');
+    var marks = raw.querySelectorAll('mark'), fills = cands.querySelectorAll('.fill');
+    function s1() { steps[0].classList.remove('wait'); marks.forEach(function (m) { m.classList.add('lit'); }); }
+    function s2() { steps[1].classList.remove('wait'); fills.forEach(function (f) { f.style.width = f.dataset.w + '%'; }); }
+    function s3() {
+      steps[2].classList.remove('wait');
+      var top = ex.cands[0];
+      result.innerHTML = '<span class="code">' + top[0] + '</span><strong>' + esc(top[1]) + '</strong>';
+    }
+    if (!animate || reduce) { s1(); s2(); s3(); steps.forEach(function (st) { st.classList.remove('wait'); }); return; }
+    steps.forEach(function (st) { st.classList.add('wait'); });
+    result.textContent = '';
+    later(s1, 150); later(s2, 800); later(s3, 1550);
+  }
+
+  render(examples[0], false);
+  document.getElementById('nextBtn').addEventListener('click', function () {
+    i = (i + 1) % examples.length;
+    render(examples[i], true);
+  });
+})();
+</script>
+</body>
+</html>
